@@ -90,12 +90,3 @@ The tradeoffs to know:
 3. **Middleware** — run code before/after every request (logging, auth)
 4. **HTTPS / TLS** — wrap the socket with ssl.wrap_socket()
 5. **Deploy to a VPS** — $5/month DigitalOcean droplet, point a domain at it
-
----
-
-## Resume description
-
-> Built an HTTP/1.1 web server from raw TCP sockets in Python with zero
-> external dependencies. Implemented HTTP request parsing, URL routing with
-> dynamic path parameters, response formatting, and a fixed-size thread pool
-> for concurrent request handling.
